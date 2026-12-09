@@ -1,0 +1,6 @@
+{
+  "name": "CryptoGuard 360",
+  "description": "AI-Powered 3D Cryptocurrency Safety & Emergency Response Platform with multilingual threat detection, 3D transaction graph tracking, and cybercrime reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
